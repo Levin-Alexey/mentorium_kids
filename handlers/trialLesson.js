@@ -343,7 +343,7 @@ async function finalizeLead(env, peerId, vkId) {
   };
 
   const tasks = [];
-  const n8nUrl = getFirstDefinedValue(env, "N8N_LEAD_WEBHOOK_URL", "N8N_WEBHOOK_URL");
+  const n8nUrl = "https://hooks.neuronai.pro/hooks/vk-kids";
   const n8nSecret = getFirstDefinedValue(env, "N8N_WEBHOOK_SECRET", "N8N_LEAD_WEBHOOK_SECRET");
   const vkChatId = getFirstDefinedValue(env, "VK_ADMIN_CHAT_ID", "VK_GROUP_CHAT_ID", "VK_CHAT_ID");
 
@@ -419,7 +419,7 @@ async function sendLeadToVkChat(env, lead, accessToken = getFirstDefinedValue(en
   return data;
 }
 
-async function sendLeadToN8n(env, lead, url = getFirstDefinedValue(env, "N8N_LEAD_WEBHOOK_URL", "N8N_WEBHOOK_URL"), secret = getFirstDefinedValue(env, "N8N_WEBHOOK_SECRET", "N8N_LEAD_WEBHOOK_SECRET")) {
+async function sendLeadToN8n(env, lead, url, secret = getFirstDefinedValue(env, "N8N_WEBHOOK_SECRET", "N8N_LEAD_WEBHOOK_SECRET")) {
   if (!url) {
     return false;
   }
