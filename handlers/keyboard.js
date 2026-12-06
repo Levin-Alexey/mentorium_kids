@@ -4,15 +4,15 @@
 export const MAIN_MENU_KEYBOARD = {
   inline: true,
   buttons: [
-    [
-      {
-        action: {
-          type: "callback",
-          label: "🎮 БЕСПЛАТНЫЙ УРОК",
-          payload: JSON.stringify({ action: "trial_lesson" }),
-        },
-      },
-    ],
+    // [
+    //   {
+    //     action: {
+    //       type: "callback",
+    //       label: "🎮 БЕСПЛАТНЫЙ УРОК",
+    //       payload: JSON.stringify({ action: "trial_lesson" }),
+    //     },
+    //   },
+    // ],
     [
       {
         action: {
